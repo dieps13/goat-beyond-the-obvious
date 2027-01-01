@@ -1,5 +1,5 @@
 <p align="center">
-  <img src=".github/assets/mascot.png" alt="Goat Beyond the Obvious Mascot" width="210" />
+  <img src=".github/assets/mascot.jpg" alt="Goat Beyond the Obvious Mascot" width="210" />
 </p>
 
 <h1 align="center">Goat Beyond the Obvious</h1>
