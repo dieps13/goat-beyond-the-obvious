@@ -10,16 +10,16 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/status-early%20bootstrap-0b5f66?style=flat-square&amp;labelColor=071e26" alt="Early bootstrap status" />
-  <img src="https://img.shields.io/badge/python-3.11%2B-0b5f66?style=flat-square&amp;labelColor=071e26" alt="Python 3.11+" />
-  <img src="https://img.shields.io/badge/dependencies-0%20stdlib%20only-129692?style=flat-square&amp;labelColor=071e26" alt="Zero runtime dependencies" />
-  <img src="https://img.shields.io/badge/domain-scientific%20research-0b5f66?style=flat-square&amp;labelColor=071e26" alt="Scientific research domain" />
-  <a href="https://github.com/dieps13/show-me-the-goat"><img src="https://img.shields.io/badge/sister%20project-Show%20Me%20The%20Goat-129692?style=flat-square&amp;labelColor=071e26" alt="Sister project: Show Me The Goat" /></a>
+  <img src="https://img.shields.io/badge/status-early%20bootstrap-167db8?style=flat-square&amp;labelColor=081b29" alt="Early bootstrap status" />
+  <img src="https://img.shields.io/badge/python-3.11%2B-167db8?style=flat-square&amp;labelColor=081b29" alt="Python 3.11+" />
+  <img src="https://img.shields.io/badge/dependencies-0%20stdlib%20only-00a6b4?style=flat-square&amp;labelColor=081b29" alt="Zero runtime dependencies" />
+  <img src="https://img.shields.io/badge/domain-scientific%20research-167db8?style=flat-square&amp;labelColor=081b29" alt="Scientific research domain" />
+  <a href="https://github.com/dieps13/show-me-the-goat"><img src="https://img.shields.io/badge/sister%20project-Show%20Me%20The%20Goat-00a6b4?style=flat-square&amp;labelColor=081b29" alt="Sister project: Show Me The Goat" /></a>
 </p>
 
 <p align="center">
   <strong>Scientific research context governance &middot; Literature &amp; hypothesis trails &middot; Deterministic evidence checks</strong><br />
-  <sub>Forking tested Python 3.11+ stdlib core from Show Me The Goat v0.9.0 &middot; No package install planned</sub>
+  <sub>Built on the verifiable trail foundation of Show Me The Goat &middot; Zero runtime dependencies &middot; No package install planned</sub>
 </p>
 
 <p align="center">
@@ -35,11 +35,11 @@
 
 ## Goat Beyond the Obvious
 
-[Show Me The Goat](https://github.com/dieps13/show-me-the-goat) is the mountain goat that leads you across the rough terrain of software engineering - testing ledges, marking dead ends, and leaving hoofprints that prove the path holds.
+[Show Me The Goat](https://github.com/dieps13/show-me-the-goat) builds the verifiable **trail** - testing ledges, marking dead ends, and leaving hoofprints that prove the software path holds.
 
-With **Goat Beyond the Obvious**, the same goat keeps climbing, now carrying a magnifying glass. In scientific research, crossing the surface is never enough. The convenient intuition, the first smooth plot, or a plausible citation volunteered by an AI agent is never the finish line - **"the obvious" is only the starting point**.
+**Goat Beyond the Obvious** walks that same verifiable trail with a **magnifying glass** as an extension layer. In scientific research, crossing the surface is never enough. The convenient intuition, the first smooth plot, or a plausible citation volunteered by an AI agent is never the finish line - **"the obvious" is only the starting point**.
 
-Instead of rushing to ship, the goat stops, asks *why* things behave the way they do, inspects the cracks beneath the rock, checks every claim against real evidence, and records whether each hypothesis is confirmed, disproved, or still inconclusive.
+Instead of rushing to ship, the goat stops to ask *why*, inspects the cracks beneath the surface, traces claims and evidence to the root, and records whether each hypothesis is confirmed, disproved, or still inconclusive.
 
 ## Why a Separate Harness
 
@@ -63,7 +63,7 @@ Keeping research in its own harness lets both projects stay focused, small, and 
 
 ## Planned Layout
 
-Planned workspace layout after porting the tested zero-dependency core from `Show Me The Goat v0.9.0`:
+Planned workspace layout after combining the proven `Show Me The Goat v1.0` verifiable-trail core with the research templates and checks baselined in `v0.9.0`:
 
 ```text
 AGENTS.md                   # Session-start router for AI agents
@@ -98,12 +98,13 @@ data/                       # Immutable raw/ and reproducible processed/ (gitign
 
 | Project | Role | Status |
 | :--- | :--- | :--- |
-| [Show Me The Goat](https://github.com/dieps13/show-me-the-goat) | Product & software engineering context governance harness | Active (`v0.9.0` in review) |
+| [Show Me The Goat](https://github.com/dieps13/show-me-the-goat) | Product & software engineering context governance harness | Active (`v0.9.0` on `main`) |
 | **Goat Beyond the Obvious** *(this repo)* | Scientific research, literature, and experimental evidence harness | Early bootstrap |
 | **Let The Goat Lead** | Autonomous runtime agent harness | In development |
 
 ## Roadmap
 
-- [ ] Freeze and tag `Show Me The Goat v0.9.0` as the shared infrastructure baseline.
-- [ ] Port the zero-dependency verification core, research templates (`briefs`, `literature`, `survey`, `lab`, `deliver`), academic craft playbooks, and research checks into this repository under dedicated plugin, skill, and CLI identifiers.
-- [ ] Add research-native upgrades: structured Proposal/Framing templates, Claim-to-Evidence traceability checks, and migration compatibility for existing research repositories.
+- [ ] Freeze and tag `Show Me The Goat v0.9.0` as the stable baseline preserving `briefs` and `literature` for existing research repositories.
+- [ ] Design and prove the next-generation verifiable-trail core in `Show Me The Goat v1.0` (typed links, content-hash `STALE` propagation, metadata indexing, and dialogue auto-structuring).
+- [ ] Port the proven `v1.0` trail core alongside `v0.9.0` research templates (`briefs`, `literature`, `survey`, `lab`, `deliver`), academic craft playbooks, and checks into this repository under dedicated plugin, skill, and CLI identifiers.
+- [ ] Extend the trail with the magnifying-glass research layer: structured Proposal/Framing templates, Claim-to-Evidence root traceability checks, and smooth migration for existing research repositories.
